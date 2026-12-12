@@ -134,3 +134,5 @@
 2026-11-19  perpjeton-doublons-config  15ef88458c758d7f
 2026-11-22  n1-porte0-table  58982c531f10a1bd
 2026-11-25  oracles-c29-calcul  e5863baf4d41001a
+2026-12-12  perpjeton-doublons-resultat  55bddd99f01008f1
+2026-12-12  perpjeton-doublons-resultat-json  3ec667329396ddbf
