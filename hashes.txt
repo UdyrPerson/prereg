@@ -137,3 +137,4 @@
 2026-12-12  perpjeton-doublons-resultat  55bddd99f01008f1
 2026-12-12  perpjeton-doublons-resultat-json  3ec667329396ddbf
 2026-12-19  soltrader-t1-manifeste  4fde1885e23874a8
+2026-12-19  soltrader-l1v1  46d4f03b8023007a
