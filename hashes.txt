@@ -140,3 +140,4 @@
 2026-12-19  soltrader-l1v1  46d4f03b8023007a
 2026-12-19  soltrader-banc  b20b6f5343dce468
 2026-12-19  soltrader-t2-manifeste  e2866ca4dca08d06
+2026-12-20  rl-twap-ext-script  bb5791ddb44f3f7b
