@@ -173,3 +173,5 @@
 2026-12-25  balayage-2026-12-24/g4_uma.py  963746e390c4a6fb
 2026-12-25  balayage-2026-12-24/g4_keccak.py  bf31d1d23285f3b3
 2026-12-25  balayage-2026-12-24/uma2_test_ecarts.md  2559788a6fb97dfe
+2026-12-25  balayage-2026-12-24/avant_2027.md  f9f37521486bad7c
+2026-12-25  balayage-2026-12-24/avant_2027.py  322f236dba760260
