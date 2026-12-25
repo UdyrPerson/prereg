@@ -144,3 +144,9 @@
 2026-12-22  soltrader-amendement-A1  775fd2485040e2c9
 2026-12-24  soltrader-retraits-printemps  52a5c2d837ceb003
 2026-12-25  soltrader-retraits-avant  5b330eefbf5e0d09
+2026-12-25  balayage-maker-v2-final  843648f1d3656de9
+2026-12-25  balayage-maker-v2-protocole  049577f7a2bd6770
+2026-12-25  balayage-maker-v2-puissance  bb854ad51daedce2
+2026-12-25  balayage-maker-v2-taille  9ddea8065f081999
+2026-12-25  balayage-fonds-protocole  02ebc8e0d34157ee
+2026-12-25  balayage-obs-div-2027q1  e6bbe43a34006b52
