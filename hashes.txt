@@ -156,3 +156,6 @@
 2026-12-25  balayage-filets-gv-protocole  299dcbe363c5cef7
 2026-12-25  balayage-filets-gv-regle  9a63110b5ea2fc0f
 2026-12-25  balayage-filets-gv-garde  0b7831503c6ae8cd
+2026-12-25  metaculus/REGLE.md  b9ba18d1e409b52b
+2026-12-25  metaculus/robot.py  1c54f2669c0739c1
+2026-12-25  metaculus/bilan.py  be21efc0bd6edcbf
