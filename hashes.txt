@@ -175,3 +175,10 @@
 2026-12-25  balayage-2026-12-24/uma2_test_ecarts.md  2559788a6fb97dfe
 2026-12-25  balayage-2026-12-24/avant_2027.md  f9f37521486bad7c
 2026-12-25  balayage-2026-12-24/avant_2027.py  322f236dba760260
+2026-12-25  balayage-2026-12-24/retardataires-anj-smarkets.md  04459d70c8f7e70c
+2026-12-25  balayage-2026-12-24/retardataires-anj-smarkets_calc.py  b24f5f0de4210835
+2026-12-25  balayage-2026-12-24/c2_markout.py  2a82569c8c61e9e5
+2026-12-25  balayage-2026-12-24/c2.md  0549986f42d76194
+2026-12-25  balayage-2026-12-24/f6.md  09d28a7b1c519c4a
+2026-12-25  balayage-2026-12-24/f6_mm.py  e4ebf298bac15d3c
+2026-12-25  balayage-2026-12-24/f6_me_hist180.py  80108d93d3c31fd8
