@@ -161,3 +161,6 @@
 2026-12-25  metaculus/bilan.py  be21efc0bd6edcbf
 2026-12-25  metaculus/robot.py-v2-plomberie  3ee2ec7eff6ee355
 2026-12-25  metaculus/robot.py-v3-plomberie  2a7fb804ddd7ee66
+2026-12-25  balayage-2026-12-24/uma2_test_protocole.md  fc8068398afc99b7
+2026-12-25  balayage-2026-12-24/uma_rejeu_live.py  ef5036f037b7e54d
+2026-12-25  balayage-2026-12-24/uma_rejeu_espn.py  b04241a7817e1d1f
