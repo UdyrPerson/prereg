@@ -164,3 +164,11 @@
 2026-12-25  balayage-2026-12-24/uma2_test_protocole.md  fc8068398afc99b7
 2026-12-25  balayage-2026-12-24/uma_rejeu_live.py  ef5036f037b7e54d
 2026-12-25  balayage-2026-12-24/uma_rejeu_espn.py  b04241a7817e1d1f
+2026-12-25  balayage-2026-12-24/uma2_test.py  9978c2261cea26ae
+2026-12-25  balayage-2026-12-24/uma2_test.service  f570f1c26fe673ec
+2026-12-25  balayage-2026-12-24/uma_rejeu_eval.py  093bf7c2d186efa6
+2026-12-25  balayage-2026-12-24/uma_rejeu_gamma.py  d9e54617bb7de4e5
+2026-12-25  balayage-2026-12-24/uma_rejeu_fill.py  fc8d9f42d1b9da4c
+2026-12-25  balayage-2026-12-24/uma_rejeu_crypto.py  712cd1fb9f801bd6
+2026-12-25  balayage-2026-12-24/g4_uma.py  963746e390c4a6fb
+2026-12-25  balayage-2026-12-24/g4_keccak.py  bf31d1d23285f3b3
