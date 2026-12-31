@@ -184,3 +184,4 @@
 2026-12-25  balayage-2026-12-24/f6_me_hist180.py  80108d93d3c31fd8
 2026-12-26  balayage-2026-12-24/uma2_test_lecture.py  9e1f542430f58145
 2026-12-27  balayage-2026-12-24/retardataires-anj-smarkets.md  8463041ae5c9988b
+2026-12-31  ple/protocole-2026-12-31.md  fadaedca940a055f
