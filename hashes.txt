@@ -187,3 +187,7 @@
 2026-12-31  ple/protocole-2026-12-31.md  fadaedca940a055f
 2026-12-31  ple/protocole-effort-2026-12-31.md  f29f69dc00d94c7d
 2026-12-31  ple/choix.py  1c88299373bceb75
+2027-01-01  ple/protocole-versions-2027-01-01.md  a3efa4788e5b790b
+2027-01-01  ple/versions.py  0f7ba91fe755312e
+2027-01-01  ple/etat_passages.py  cc424149964b95e5
+2027-01-01  ple/plans.py  e907f68f0862a6e3
